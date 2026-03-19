@@ -58,6 +58,7 @@
     "e2e": "npx playwright test",
     "typedoc": "typedoc",
     "size": "size-limit",
+    "prepare": "npm run build",
     "prepublishOnly": "npm run typedoc && rimraf lib && npm run build"
   },
   "devDependencies": {
